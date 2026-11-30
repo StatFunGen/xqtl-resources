@@ -91,7 +91,7 @@ Annotations used by the CUIMC1 analysis
 QTL analysis for this dataset is documented in [../../qtl/eQTL/ROSMAP_snRNAseq_pseudo_bulk_qtl.md](../../qtl/eQTL/ROSMAP_snRNAseq_pseudo_bulk_qtl.md).
 
 Flagship paper analyses:
-- Fine-mapping (SuSiE-RSS): [syn69670592](https://www.synapse.org/Synapse:syn69670592)
+- Fine-mapping (SuSiE): [syn69670592](https://www.synapse.org/Synapse:syn69670592)
 - TWAS weight models: [syn72280606](https://www.synapse.org/Synapse:syn72280606) (the shared ROSMAP folder; all models are in [syn69670600](https://www.synapse.org/Synapse:syn69670600))
 - Quantile TWAS (qTWAS) models: not available yet
 - Multi-context colocalization (ColocBoost): [syn69670597](https://www.synapse.org/Synapse:syn69670597)

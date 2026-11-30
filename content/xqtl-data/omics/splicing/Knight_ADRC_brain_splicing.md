@@ -30,7 +30,7 @@ Xuanhe Chen
 QTL analysis for this dataset is documented in [../../qtl/sQTL/Knight_ADRC_brain_splicing_qtl.md](../../qtl/sQTL/Knight_ADRC_brain_splicing_qtl.md).
 
 Flagship paper analyses:
-- Fine-mapping (SuSiE-RSS): [syn69670592](https://www.synapse.org/Synapse:syn69670592)
+- Fine-mapping (SuSiE): [syn69670592](https://www.synapse.org/Synapse:syn69670592)
 - TWAS weight models: not currently available on the AD Knowledge Portal for this dataset
 - Quantile TWAS (qTWAS) models: not available yet
 - Multi-context colocalization (ColocBoost): [syn69670597](https://www.synapse.org/Synapse:syn69670597)

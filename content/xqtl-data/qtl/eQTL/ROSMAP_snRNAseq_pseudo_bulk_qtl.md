@@ -10,7 +10,7 @@ niagads: NG00184
 niagads_type: snuc-eQTL
 status: staged
 release:
-synapse_ids: [syn69670592, syn69670600, syn69670597, syn69865816, syn69670630]
+synapse_ids: [syn69670592, syn69670600, syn69670597, syn69865816, syn69670630, syn70090830, syn72280606]
 lead_analysts: [Hao Sun, Masashi Fujita]
 last_verified:
 methods:
@@ -111,13 +111,13 @@ df <- readRDS("matrix-eqtl.rds")$cis$eqtl
 **output of TensorQTL.ipynb**
 
   
-### Path(s) to fine-mapping with SuSiE RSS model
+### Path(s) to fine-mapping with SuSiE model
 
-Fine-mapping model objects (SuSiE-RSS, `.rds`) are available in the [fine-mapping models folder (syn69670592)](https://www.synapse.org/Synapse:syn69670592).
+Fine-mapping model objects (SuSiE, `.rds`) for this dataset are in the [ROSMAP_eQTL folder (syn70090830)](https://www.synapse.org/Synapse:syn70090830), which holds the CUIMC1, MIT and mega snRNA-seq models, inside the [fine-mapping models folder (syn69670592)](https://www.synapse.org/Synapse:syn69670592) that holds every dataset's models.
 
 ### Path(s) to TWAS models
 
-Pre-trained TWAS weight models for this context: [syn69670600](https://www.synapse.org/Synapse:syn69670600)
+Pre-trained TWAS weight models for this dataset: [ROSMAP_eQTL folder (syn72280606)](https://www.synapse.org/Synapse:syn72280606), with CUIMC1, MIT and mega subfolders, inside the [TWAS models folder (syn69670600)](https://www.synapse.org/Synapse:syn69670600)
 
 Quantile TWAS (qTWAS) models: not available yet
 

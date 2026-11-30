@@ -9,7 +9,7 @@ sample_note: 91 to 537 by region
 access: controlled
 status: staged
 release:
-synapse_ids: [syn77650756, syn77652326, syn77827202, syn69865816]
+synapse_ids: [syn77650756, syn77652326, syn77827202, syn77716947, syn69865816]
 lead_analysts: [Carlos F. Buen Abad Najar, Ru Feng]
 last_verified:
 methods:
@@ -41,4 +41,4 @@ Torino was run twice on 12,297 protein-coding genes, once with three patterns pe
 
 ## Analyses
 
-The AD Knowledge Portal folders hold two Torino runs, K3 and K5. Both have fine-mapping, cis export and TWAS weights; the ColocBoost model folder has K5 only. Colocalization with AD GWAS (Bellenguez 2022) is in the AD GWAS and xQTL colocalization folder listed above for both runs: K5 as colocalization tables and K3 as a ColocBoost output. The AD Loci Explorer counts tpQTL colocalization as xQTL support for AD loci.
+The AD Knowledge Portal folders hold two Torino runs, K3 and K5. Both have fine-mapping, cis export and TWAS weights; the ColocBoost model folder has K5 only. Colocalization with AD GWAS (Bellenguez 2022) is in the AD GWAS and xQTL colocalization folder listed above for both runs: K5 as colocalization tables and K3 as a ColocBoost output. The K5 AD GWAS and xQTL colocalization models are in the [ROSMAP_tpQTL folder (syn77716947)](https://www.synapse.org/Synapse:syn77716947). The AD Loci Explorer counts tpQTL colocalization as xQTL support for AD loci.

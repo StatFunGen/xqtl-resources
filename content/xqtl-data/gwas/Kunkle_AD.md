@@ -22,7 +22,7 @@ Oluwatosin Olayinka
 
 The original summary statistics (GRCh37) and a liftover to GRCh38 are held on the Columbia University (CU) cluster.
 
-## Path to SuSiE RSS Fine-mapping Objects
+## Path to SuSiE-rRSS Fine-mapping Objects
 - AD GWAS fine-mapping models (AD Knowledge Portal): [syn69670625](https://www.synapse.org/Synapse:syn69670625)
 - Additional fine-mapping objects: [syn69865805](https://www.synapse.org/Synapse:syn69865805)
 

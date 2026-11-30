@@ -9,7 +9,7 @@ access: controlled
 niagads: NG00184
 status: staged
 release:
-synapse_ids: [syn69670592, syn69670600, syn69670597, syn69865816, syn69670630]
+synapse_ids: [syn69670592, syn69670600, syn69670597, syn69865816, syn69670630, syn70095508, syn70094766, syn74987534, syn74986553]
 lead_analysts: [Minghui Wang]
 last_verified:
 methods:
@@ -52,20 +52,20 @@ The notebooks in this folder contain the commands and data wrangling codes for a
 **output of TensorQTL.ipynb**
 
 
-### Path(s) to fine-mapping with SuSiE RSS model
+### Path(s) to fine-mapping with SuSiE model
 
-Fine-mapping model objects (SuSiE-RSS, `.rds`) are available in the [fine-mapping models folder (syn69670592)](https://www.synapse.org/Synapse:syn69670592).
+Fine-mapping model objects (SuSiE, `.rds`) for this dataset are in the [MSBB_eQTL folder (syn70095508)](https://www.synapse.org/Synapse:syn70095508), inside the [fine-mapping models folder (syn69670592)](https://www.synapse.org/Synapse:syn69670592) that holds every dataset's models.
 
 ### Path(s) to TWAS models
 
-Pre-trained TWAS weight models for this context: [syn69670600](https://www.synapse.org/Synapse:syn69670600)
+Pre-trained TWAS weight models for this dataset: [MSBB_eQTL folder (syn70094766)](https://www.synapse.org/Synapse:syn70094766), inside the [TWAS models folder (syn69670600)](https://www.synapse.org/Synapse:syn69670600)
 
 Quantile TWAS (qTWAS) models: not available yet
 
 ### Path(s) to colocalization with SuSiE-coloc / ColocBoost
 
-Multi-context colocalization models (ColocBoost): [syn69670597](https://www.synapse.org/Synapse:syn69670597)
+Multi-context colocalization models (ColocBoost): [MSBB folder (syn74987534)](https://www.synapse.org/Synapse:syn74987534), inside the [colocalization models folder (syn69670597)](https://www.synapse.org/Synapse:syn69670597)
 
 AD GWAS–xQTL colocalization results: [syn69865816](https://www.synapse.org/Synapse:syn69865816)
 
-AD GWAS–xQTL colocalization models: [syn69670630](https://www.synapse.org/Synapse:syn69670630)
+AD GWAS–xQTL colocalization models: [MSBB folder (syn74986553)](https://www.synapse.org/Synapse:syn74986553), inside the [AD GWAS–xQTL colocalization models folder (syn69670630)](https://www.synapse.org/Synapse:syn69670630)

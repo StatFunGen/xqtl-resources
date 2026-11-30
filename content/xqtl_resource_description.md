@@ -134,7 +134,7 @@ All FunGen-xQTL flagship paper datasets are hosted on the [AD Knowledge Portal](
 | AD GWAS models | AD GWAS fine-mapping, colocalization and TWAS association results | [syn69670621](https://www.synapse.org/Synapse:syn69670621) |
 | AD–xQTL integration models | AD–xQTL colocalization models and cTWAS results | [syn69670622](https://www.synapse.org/Synapse:syn69670622) |
 | Linear regression summary statistics | R linear model residual and tensorQTL summary statistics | [syn69670638](https://www.synapse.org/Synapse:syn69670638) |
-| Fine-mapping models | SuSiE-RSS / fSuSiE model objects (.rds) for all xQTL datasets | [syn69670592](https://www.synapse.org/Synapse:syn69670592) |
+| Fine-mapping models | SuSiE / fSuSiE model objects (.rds) for all xQTL datasets | [syn69670592](https://www.synapse.org/Synapse:syn69670592) |
 | Multi-context fine-mapping | Multi-context fine-mapping summaries (ROSMAP, MSBB) | [syn69865754](https://www.synapse.org/Synapse:syn69865754) |
 | Multi-gene fine-mapping | Multi-gene fine-mapping summaries (eQTL, pQTL) | [syn69865757](https://www.synapse.org/Synapse:syn69865757) |
 | Trans fine-mapping | Trans-xQTL fine-mapping summaries | [syn69865773](https://www.synapse.org/Synapse:syn69865773) |
@@ -144,7 +144,7 @@ All FunGen-xQTL flagship paper datasets are hosted on the [AD Knowledge Portal](
 | Colocalization models | ColocBoost multi-context + SuSiE-coloc pairwise models | [syn69670597](https://www.synapse.org/Synapse:syn69670597) |
 | TWAS weight models | Pre-trained TWAS weight models (eQTL, sQTL, pQTL, glycoQTL) | [syn69670600](https://www.synapse.org/Synapse:syn69670600) |
 | qTWAS models | Quantile TWAS weight models | not available yet |
-| AD GWAS fine-mapping | SuSiE-RSS fine-mapping results for AD GWAS | [syn69670625](https://www.synapse.org/Synapse:syn69670625) |
+| AD GWAS fine-mapping | SuSiE-rRSS fine-mapping results for AD GWAS | [syn69670625](https://www.synapse.org/Synapse:syn69670625) |
 | AD GWAS colocalization results | Cross-GWAS ColocBoost colocalization summary | [syn69865814](https://www.synapse.org/Synapse:syn69865814) |
 | AD GWAS fine-mapping top loci | Per-study AD GWAS top loci (incl. 2026 Bellenguez updates) | [syn69865805](https://www.synapse.org/Synapse:syn69865805) |
 | AD–xQTL colocalization results | AD GWAS × xQTL colocalization summary statistics | [syn69865816](https://www.synapse.org/Synapse:syn69865816) |

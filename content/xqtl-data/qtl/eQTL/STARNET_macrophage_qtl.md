@@ -7,7 +7,7 @@ context: macrophage
 access: controlled
 status: staged
 release:
-synapse_ids: [syn69670592, syn69670600, syn69670597, syn69865816, syn69670630]
+synapse_ids: [syn69670592, syn69670600, syn69670597, syn69865816, syn69670630, syn70090832, syn70090859]
 lead_analysts: [Travyse Edwards]
 last_verified:
 sample_size: 471
@@ -130,13 +130,13 @@ Wang lab:
 - Genotype level imputation :
 - Imputation Panel :
 
-### Path(s) to fine-mapping with SuSiE RSS model
+### Path(s) to fine-mapping with SuSiE model
 
-Fine-mapping model objects (SuSiE-RSS, `.rds`) are available in the [fine-mapping models folder (syn69670592)](https://www.synapse.org/Synapse:syn69670592).
+Fine-mapping model objects (SuSiE, `.rds`) for this dataset are in the [STARNET_eQTL folder (syn70090832)](https://www.synapse.org/Synapse:syn70090832), inside the [fine-mapping models folder (syn69670592)](https://www.synapse.org/Synapse:syn69670592) that holds every dataset's models.
 
 ### Path(s) to TWAS models
 
-Pre-trained TWAS weight models for this context: [syn69670600](https://www.synapse.org/Synapse:syn69670600)
+Pre-trained TWAS weight models for this dataset: [STARNET_eQTL folder (syn70090859)](https://www.synapse.org/Synapse:syn70090859), inside the [TWAS models folder (syn69670600)](https://www.synapse.org/Synapse:syn69670600)
 
 Quantile TWAS (qTWAS) models: not available yet
 

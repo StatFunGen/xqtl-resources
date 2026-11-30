@@ -4,7 +4,7 @@ Protein quantitative trait loci (pQTL) identify genetic variants that influence 
 
 ## Overview
 
-pQTL mapping was performed using the [FunGen-xQTL pipeline](https://statfungen.github.io/xqtl-protocol/). Protein abundance measurements from tandem mass tag (TMT) mass spectrometry underwent normalization, batch correction, and covariate adjustment prior to tensorQTL-based association testing. Fine-mapping was performed using SuSiE-RSS yielding posterior inclusion probabilities (PIPs) and credible sets.
+pQTL mapping was performed using the [FunGen-xQTL pipeline](https://statfungen.github.io/xqtl-protocol/). Protein abundance measurements from tandem mass tag (TMT) mass spectrometry underwent normalization, batch correction, and covariate adjustment prior to tensorQTL-based association testing. Fine-mapping was performed using SuSiE yielding posterior inclusion probabilities (PIPs) and credible sets.
 
 ## Available Datasets
 
@@ -20,7 +20,7 @@ pQTL mapping was performed using the [FunGen-xQTL pipeline](https://statfungen.g
 
 ### Single-Context Fine-mapping
 
-Fine-mapping using **SuSiE-RSS** per protein, providing:
+Fine-mapping using **SuSiE** per protein, providing:
 - Posterior inclusion probabilities (PIPs)
 - 95% credible sets
 - Standardized effect sizes

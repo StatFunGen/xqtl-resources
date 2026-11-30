@@ -38,9 +38,9 @@ Anjing Liu
 
 
 
-### Path(s) to fine-mapping with fSuSiE / SuSiE RSS model
+### Path(s) to fine-mapping with fSuSiE / SuSiE model
 
-Fine-mapping model objects (fSuSiE/SuSiE-RSS, `.rds`) are available in the [fine-mapping models folder (syn69670592)](https://www.synapse.org/Synapse:syn69670592).
+Fine-mapping model objects (fSuSiE/SuSiE, `.rds`) are available in the [fine-mapping models folder (syn69670592)](https://www.synapse.org/Synapse:syn69670592).
 
 ### Path(s) to colocalization
 

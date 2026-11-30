@@ -243,12 +243,12 @@ Between xQTL and AD, pairwise.
 | `nsnps`       | integer   | Number of SNPs included in colocalization test                                                            |
 | `SNP_PPH4`    | double    | Posterior probability of SNP causality for shared signal given H4 hypothesis                               |
 | `TADB_region` | character | TAD boundary identifier where fSuSiE was conducted                                                         |
-| `AD`          | character | Alzheimer's disease GWAS dataset name (SuSiE-RSS fine-mapped)                                              |
+| `AD`          | character | Alzheimer's disease GWAS dataset name (SuSiE-rRSS fine-mapped)                                              |
 | `xQTL`        | character | xQTL dataset name (fSuSiE fine-mapped)                                                                     |
 | `xQTL_hit`    | character | Lead SNP of fine-mapped effect in xQTL dataset                                                            |
 | `AD_hit`      | character | Lead SNP of fine-mapped effect in AD GWAS dataset                                                         |
 | `xQTL_L`      | integer   | Fine-mapped effect index in xQTL (from fSuSiE)                                                            |
-| `AD_L`        | integer   | Fine-mapped effect index in AD GWAS (from SuSiE-RSS)                                                      |
+| `AD_L`        | integer   | Fine-mapped effect index in AD GWAS (from SuSiE-rRSS)                                                      |
 | `PP.H0.abf`   | double    | Posterior probability of H0: no association in either study                                                |
 | `PP.H1.abf`   | double    | Posterior probability of H1: association in xQTL only                                                      |
 | `PP.H2.abf`   | double    | Posterior probability of H2: association in AD GWAS only                                                   |

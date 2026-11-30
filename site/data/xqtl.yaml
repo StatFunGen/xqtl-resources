@@ -12,7 +12,8 @@ home:
     One participant can contribute several tissues, cell types and assays.
   updated: "November 2026"
   loci: "226"
-  # Molecular modalities: counted from the modalities list below (nine, with tpQTL as its own type).
+  # Molecular modalities, as counted in the flagship paper (tpQTL is part of the RNA modality there).
+  modalities: "8"
   # Announcement bar on the home page. Leave text empty to hide it; url is optional.
   announce:
     text: "Phase 1 files are coming to the AD Knowledge Portal. The catalog already lists every dataset and how to request access."

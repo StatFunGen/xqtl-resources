@@ -7,7 +7,7 @@ context: 5 brain regions
 access:
 status: staged
 release:
-synapse_ids: [syn69670592, syn69670600, syn69670597, syn69865816, syn69670630]
+synapse_ids: [syn69670592, syn69670600, syn69670597, syn69865816, syn69670630, syn70090820]
 lead_analysts: [FunGen-xQTL Analysis Team]
 last_verified:
 methods:
@@ -43,9 +43,9 @@ See MetaBrain processing notebooks in:
 
 - MetaBrain portal: https://www.metabrain.nl/
 
-### Path(s) to fine-mapping with SuSiE RSS model
+### Path(s) to fine-mapping with SuSiE-rRSS model
 
-Fine-mapping model objects (SuSiE-RSS, `.rds`) are available in the [fine-mapping models folder (syn69670592)](https://www.synapse.org/Synapse:syn69670592).
+Fine-mapping model objects (SuSiE-rRSS, `.rds`) for this dataset are in the [MetaBrain folder (syn70090820)](https://www.synapse.org/Synapse:syn70090820), inside the [fine-mapping models folder (syn69670592)](https://www.synapse.org/Synapse:syn69670592) that holds every dataset's models.
 
 ### Path(s) to TWAS models
 

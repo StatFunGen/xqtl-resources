@@ -105,7 +105,7 @@ ISSAC is implemented in C++ (sQTL mapping) with Python (metacell generation). Ce
 QTL analysis for this dataset is documented in [../../qtl/sQTL/ROSMAP_snuc_splicing_qtl.md](../../qtl/sQTL/ROSMAP_snuc_splicing_qtl.md).
 
 Flagship paper analyses:
-- Fine-mapping (SuSiE-RSS): [syn69670592](https://www.synapse.org/Synapse:syn69670592)
+- Fine-mapping (SuSiE): [syn69670592](https://www.synapse.org/Synapse:syn69670592)
 - TWAS weight models: [syn69670600](https://www.synapse.org/Synapse:syn69670600)
 - Quantile TWAS (qTWAS) models: not available yet
 - Multi-context colocalization (ColocBoost): [syn69670597](https://www.synapse.org/Synapse:syn69670597)

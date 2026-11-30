@@ -51,7 +51,7 @@ Analysis notebook generation in progress and will be uploaded to [https://github
 QTL analysis for this dataset is documented in [../../qtl/sQTL/ROSMAP_PCC_splicing_qtl.md](../../qtl/sQTL/ROSMAP_PCC_splicing_qtl.md).
 
 Flagship paper analyses:
-- Fine-mapping (SuSiE-RSS): [syn69670592](https://www.synapse.org/Synapse:syn69670592)
+- Fine-mapping (SuSiE): [syn69670592](https://www.synapse.org/Synapse:syn69670592)
 - TWAS weight models: [syn70094771](https://www.synapse.org/Synapse:syn70094771) (the shared ROSMAP folder; all models are in [syn69670600](https://www.synapse.org/Synapse:syn69670600))
 - Quantile TWAS (qTWAS) models: not available yet
 - Multi-context colocalization (ColocBoost): [syn69670597](https://www.synapse.org/Synapse:syn69670597)

@@ -9,7 +9,7 @@ access: controlled
 niagads: NG00184
 status: staged
 release:
-synapse_ids: [syn69670592, syn69670600, syn69670597, syn69865816, syn69670630]
+synapse_ids: [syn69670592, syn69670600, syn69670597, syn69865816, syn69670630, syn70095523, syn70094771]
 lead_analysts: [Frank Grenn]
 last_verified:
 ---
@@ -67,13 +67,13 @@ The notebooks in this folder contain the commands and data wrangling codes for a
 **output of TensorQTL.ipynb**
 
   
-### Path(s) to fine-mapping with SuSiE RSS model
+### Path(s) to fine-mapping with SuSiE model
 
-Fine-mapping model objects (SuSiE-RSS, `.rds`) are available in the [fine-mapping models folder (syn69670592)](https://www.synapse.org/Synapse:syn69670592).
+Fine-mapping model objects (SuSiE, `.rds`) for this dataset are in the [ROSMAP_sQTL folder (syn70095523)](https://www.synapse.org/Synapse:syn70095523), shared by the ROSMAP AC, DLPFC and PCC sQTL, inside the [fine-mapping models folder (syn69670592)](https://www.synapse.org/Synapse:syn69670592) that holds every dataset's models.
 
 ### Path(s) to TWAS models
 
-Pre-trained TWAS weight models for this context: [syn69670600](https://www.synapse.org/Synapse:syn69670600)
+Pre-trained TWAS weight models for this dataset: [ROSMAP_sQTL folder (syn70094771)](https://www.synapse.org/Synapse:syn70094771), shared by the ROSMAP AC, DLPFC and PCC sQTL, inside the [TWAS models folder (syn69670600)](https://www.synapse.org/Synapse:syn69670600)
 
 Quantile TWAS (qTWAS) models: not available yet
 

@@ -49,7 +49,7 @@ The FunGen-xQTL flagship paper used a large LD reference panel derived from the 
 
 - **Samples**: 16,571 individuals of European ancestry
 - **Variant call**: WGS, high-quality SNPs and indels
-- **Use**: LD reference for SuSiE-RSS fine-mapping of xQTL and AD GWAS loci
+- **Use**: LD reference for SuSiE-rRSS fine-mapping of xQTL and AD GWAS loci
 
 | Resource | AD Knowledge Portal ID |
 |----------|------------|
