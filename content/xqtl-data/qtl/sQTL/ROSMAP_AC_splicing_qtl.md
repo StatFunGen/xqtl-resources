@@ -84,9 +84,9 @@ Output files: see the AD Knowledge Portal IDs listed on this page.
 
 - data generation using psichomics still in progress
 
-### Path(s) to fine-mapping with SuSiE RSS model
+### Path(s) to fine-mapping with SuSiE model
 
-Fine-mapping model objects (SuSiE-RSS, `.rds`) for this dataset are in the [ROSMAP_sQTL folder (syn70095523)](https://www.synapse.org/Synapse:syn70095523), shared by the ROSMAP AC, DLPFC and PCC sQTL, inside the [fine-mapping models folder (syn69670592)](https://www.synapse.org/Synapse:syn69670592) that holds every dataset's models.
+Fine-mapping model objects (SuSiE, `.rds`) for this dataset are in the [ROSMAP_sQTL folder (syn70095523)](https://www.synapse.org/Synapse:syn70095523), shared by the ROSMAP AC, DLPFC and PCC sQTL, inside the [fine-mapping models folder (syn69670592)](https://www.synapse.org/Synapse:syn69670592) that holds every dataset's models.
 
 ### Path(s) to TWAS models
 

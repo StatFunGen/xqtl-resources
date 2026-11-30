@@ -130,9 +130,9 @@ Wang lab:
 - Genotype level imputation :
 - Imputation Panel :
 
-### Path(s) to fine-mapping with SuSiE RSS model
+### Path(s) to fine-mapping with SuSiE model
 
-Fine-mapping model objects (SuSiE-RSS, `.rds`) for this dataset are in the [STARNET_eQTL folder (syn70090832)](https://www.synapse.org/Synapse:syn70090832), inside the [fine-mapping models folder (syn69670592)](https://www.synapse.org/Synapse:syn69670592) that holds every dataset's models.
+Fine-mapping model objects (SuSiE, `.rds`) for this dataset are in the [STARNET_eQTL folder (syn70090832)](https://www.synapse.org/Synapse:syn70090832), inside the [fine-mapping models folder (syn69670592)](https://www.synapse.org/Synapse:syn69670592) that holds every dataset's models.
 
 ### Path(s) to TWAS models
 

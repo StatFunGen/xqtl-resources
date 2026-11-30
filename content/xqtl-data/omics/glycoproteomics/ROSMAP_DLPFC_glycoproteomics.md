@@ -51,7 +51,7 @@ Glycopeptide abundance matrices normalized from TMT-based mass spectrometry data
 QTL analysis for this dataset is documented in [../../qtl/glycoQTL/ROSMAP_DLPFC_glycoproteomics_qtl.md](../../qtl/glycoQTL/ROSMAP_DLPFC_glycoproteomics_qtl.md).
 
 Flagship paper analyses:
-- Fine-mapping (SuSiE-RSS): [syn69670592](https://www.synapse.org/Synapse:syn69670592)
+- Fine-mapping (SuSiE): [syn69670592](https://www.synapse.org/Synapse:syn69670592)
 - TWAS weight models: [syn77828034](https://www.synapse.org/Synapse:syn77828034) (this dataset's folder; all models are in [syn69670600](https://www.synapse.org/Synapse:syn69670600))
 - Quantile TWAS (qTWAS) models: not available yet
 - Multi-context colocalization (ColocBoost): [syn69670597](https://www.synapse.org/Synapse:syn69670597)

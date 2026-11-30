@@ -97,7 +97,7 @@ Phenotype data were processed via the following workflow: [phenotype_preprocessi
 QTL analysis for this dataset is documented in [../../qtl/pQTL/Knight_ADRC_brain_proteomics_qtl.md](../../qtl/pQTL/Knight_ADRC_brain_proteomics_qtl.md).
 
 Flagship paper analyses:
-- Fine-mapping (SuSiE-RSS): [syn69670592](https://www.synapse.org/Synapse:syn69670592)
+- Fine-mapping (SuSiE): [syn69670592](https://www.synapse.org/Synapse:syn69670592)
 - TWAS weight models: [syn70090845](https://www.synapse.org/Synapse:syn70090845) (this dataset's folder; all models are in [syn69670600](https://www.synapse.org/Synapse:syn69670600))
 - Quantile TWAS (qTWAS) models: not available yet
 - Multi-context colocalization (ColocBoost): [syn69670597](https://www.synapse.org/Synapse:syn69670597)

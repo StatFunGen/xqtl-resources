@@ -95,7 +95,7 @@ The notebooks in [this folder](https://github.com/cumc/fungen-xqtl-analysis/tree
 QTL analysis for this dataset is documented in [../../qtl/eQTL/STARNET_macrophage_qtl.md](../../qtl/eQTL/STARNET_macrophage_qtl.md).
 
 Flagship paper analyses:
-- Fine-mapping (SuSiE-RSS): [syn69670592](https://www.synapse.org/Synapse:syn69670592)
+- Fine-mapping (SuSiE): [syn69670592](https://www.synapse.org/Synapse:syn69670592)
 - TWAS weight models: [syn70090859](https://www.synapse.org/Synapse:syn70090859) (this dataset's folder; all models are in [syn69670600](https://www.synapse.org/Synapse:syn69670600))
 - Quantile TWAS (qTWAS) models: not available yet
 - Multi-context colocalization (ColocBoost): [syn69670597](https://www.synapse.org/Synapse:syn69670597)

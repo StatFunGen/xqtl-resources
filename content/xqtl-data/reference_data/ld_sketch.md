@@ -15,7 +15,7 @@ last_verified:
 A compressed LD reference built from the same ADSP Release 4 whole genomes as the [in-sample LD reference panel](ld_reference) (16,571 European-ancestry individuals). The genotype matrix is multiplied by a random matrix with B = 10,000 columns, so the panel holds 10,000 "pseudo-people" instead of real individuals. LD computed from the sketch matches in-sample LD on average, and the panel is far smaller than the genotypes it comes from.
 
 ## When to use it
-Use it as the LD reference for summary-statistics fine-mapping (SuSiE-RSS) and TWAS when the in-sample panel cannot be shared or is too large to move. The FGMB Atlas uses it for RWAS association testing and fine-mapping.
+Use it as the LD reference for summary-statistics fine-mapping (SuSiE-rRSS) and TWAS when the in-sample panel cannot be shared or is too large to move. The FGMB Atlas uses it for RWAS association testing and fine-mapping.
 
 ## Privacy
 No row of the sketch is one person's genotypes. As long as the random projection matrix and its seed are not released, a sketch reveals no more about who is in the cohort than the exact cohort LD would. This compares two ways of sharing LD; it is not an absolute privacy guarantee such as differential privacy (Sun et al., manuscript).

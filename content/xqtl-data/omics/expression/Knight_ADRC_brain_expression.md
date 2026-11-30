@@ -31,7 +31,7 @@ Chunming Liu
 QTL analysis for this dataset is documented in [../../qtl/eQTL/Knight_ADRC_brain_expression_qtl.md](../../qtl/eQTL/Knight_ADRC_brain_expression_qtl.md).
 
 Flagship paper analyses:
-- Fine-mapping (SuSiE-RSS): [syn69670592](https://www.synapse.org/Synapse:syn69670592)
+- Fine-mapping (SuSiE): [syn69670592](https://www.synapse.org/Synapse:syn69670592)
 - TWAS weight models: [syn70090844](https://www.synapse.org/Synapse:syn70090844) (this dataset's folder; all models are in [syn69670600](https://www.synapse.org/Synapse:syn69670600))
 - Quantile TWAS (qTWAS) models: not available yet
 - Multi-context colocalization (ColocBoost): [syn69670597](https://www.synapse.org/Synapse:syn69670597)

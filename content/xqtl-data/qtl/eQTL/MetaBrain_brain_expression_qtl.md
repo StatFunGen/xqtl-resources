@@ -43,9 +43,9 @@ See MetaBrain processing notebooks in:
 
 - MetaBrain portal: https://www.metabrain.nl/
 
-### Path(s) to fine-mapping with SuSiE RSS model
+### Path(s) to fine-mapping with SuSiE-rRSS model
 
-Fine-mapping model objects (SuSiE-RSS, `.rds`) for this dataset are in the [MetaBrain folder (syn70090820)](https://www.synapse.org/Synapse:syn70090820), inside the [fine-mapping models folder (syn69670592)](https://www.synapse.org/Synapse:syn69670592) that holds every dataset's models.
+Fine-mapping model objects (SuSiE-rRSS, `.rds`) for this dataset are in the [MetaBrain folder (syn70090820)](https://www.synapse.org/Synapse:syn70090820), inside the [fine-mapping models folder (syn69670592)](https://www.synapse.org/Synapse:syn69670592) that holds every dataset's models.
 
 ### Path(s) to TWAS models
 

@@ -33,7 +33,7 @@ Expression matrices (TMM-normalized counts) available from [MetaBrain.nl](https:
 QTL analysis for this dataset is documented in [../../qtl/eQTL/MetaBrain_brain_expression_qtl.md](../../qtl/eQTL/MetaBrain_brain_expression_qtl.md).
 
 Flagship paper analyses:
-- Fine-mapping (SuSiE-RSS): [syn69670592](https://www.synapse.org/Synapse:syn69670592)
+- Fine-mapping (SuSiE-rRSS): [syn69670592](https://www.synapse.org/Synapse:syn69670592)
 - TWAS weight models: not currently available on the AD Knowledge Portal for this dataset
 - Quantile TWAS (qTWAS) models: not available yet
 - Multi-context colocalization (ColocBoost): [syn69670597](https://www.synapse.org/Synapse:syn69670597)

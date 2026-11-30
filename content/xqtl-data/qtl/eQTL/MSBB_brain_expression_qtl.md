@@ -52,9 +52,9 @@ The notebooks in this folder contain the commands and data wrangling codes for a
 **output of TensorQTL.ipynb**
 
 
-### Path(s) to fine-mapping with SuSiE RSS model
+### Path(s) to fine-mapping with SuSiE model
 
-Fine-mapping model objects (SuSiE-RSS, `.rds`) for this dataset are in the [MSBB_eQTL folder (syn70095508)](https://www.synapse.org/Synapse:syn70095508), inside the [fine-mapping models folder (syn69670592)](https://www.synapse.org/Synapse:syn69670592) that holds every dataset's models.
+Fine-mapping model objects (SuSiE, `.rds`) for this dataset are in the [MSBB_eQTL folder (syn70095508)](https://www.synapse.org/Synapse:syn70095508), inside the [fine-mapping models folder (syn69670592)](https://www.synapse.org/Synapse:syn69670592) that holds every dataset's models.
 
 ### Path(s) to TWAS models
 
