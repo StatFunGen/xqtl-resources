@@ -4,13 +4,13 @@
 # metadata header (see template/metadata_header.md).
 
 # Headline numbers on the home page, as reported in the flagship paper (77 datasets and
-# 2,328 participants: Supplementary Table 2 and Online Methods). Loci: AD loci release 20261102.
+# 2,328 participants: Supplementary Table 2 and Online Methods). Loci: AD loci release 20261210.
 home:
   datasets: "77"
   participants: "2,328"
   participants_note: >-
     One participant can contribute several tissues, cell types and assays.
-  updated: "November 2026"
+  updated: "December 2026"
   loci: "226"
   # Molecular modalities, as counted in the flagship paper (tpQTL is part of the RNA modality there).
   modalities: "8"
