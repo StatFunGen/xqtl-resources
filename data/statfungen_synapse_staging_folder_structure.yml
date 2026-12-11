@@ -634,6 +634,44 @@ xQTL_GWAS_models: #syn69670588
           fine_mapping: #syn70095528
             batch{1..2}: #syn7266772{2..3}
               - STARNET_eQTL.*.univariate_bvsr.rds
+      multi_context: #syn79004161
+        MSBB_eQTL: #syn79004162
+          export: #syn79004163
+            batch{1..4}: #syn7900416{4..7}
+              - MSBB.*.cis_results_db.export.rds
+              - MSBB.*.cis_results_db.export.rds.md5
+              - MSBB.*.pip_sum
+          fine_mapping: #syn79004168
+            batch{1..2}: #syn79004169, syn79004170
+              - MSBB_eQTL.*.multicontext_bvsr.rds
+        ROSMAP_All: #syn79004171
+          export: #syn79004172
+            batch{1..5}: #syn7900417{3..7}
+              - ROSMAP.*.cis_results_db.export.rds
+              - ROSMAP.*.cis_results_db.export.rds.md5
+              - ROSMAP.*.pip_sum
+          fine_mapping: #syn79004178
+            batch{1..2}: #syn79004179, syn79004180
+              - ROSMAP_DeJager.*.multicontext_bvsr.rds
+      multi_gene: #syn79004181
+        MSBB: #syn79004182
+          export: #syn79004183
+            batch1: #syn79004184
+              - MSBB.*.cis_results_db.export.rds
+              - MSBB.*.cis_results_db.export.rds.md5
+              - MSBB.*.pip_sum
+          fine_mapping: #syn79004185
+            batch1: #syn79004186
+              - MSBB_*.*.multigene_bvsr.rds
+        ROSMAP: #syn79004187
+          export: #syn79004188
+            batch1: #syn79004189
+              - ROSMAP.*.cis_results_db.export.rds
+              - ROSMAP.*.cis_results_db.export.rds.md5
+              - ROSMAP.*.pip_sum
+          fine_mapping: #syn79004190
+            batch{1..3}: #syn7900419{1..3}
+              - ROSMAP_*.*.multigene_bvsr.rds
       trans:
         eQTL: []
         pQTL: []
