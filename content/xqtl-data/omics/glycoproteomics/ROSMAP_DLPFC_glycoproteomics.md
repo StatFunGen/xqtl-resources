@@ -6,7 +6,7 @@ cohort: ROSMAP
 context: DLPFC
 access: controlled
 status: staged
-synapse_ids: [syn17015098, syn69670592, syn69670597, syn69670600, syn69670630, syn69865816]
+synapse_ids: [syn78855123, syn78854926, syn69670592, syn69670597, syn69670600, syn69670630, syn69865816]
 lead_analysts: [FunGen-xQTL Analysis Working Group]
 last_verified:
 ---
@@ -28,7 +28,7 @@ FunGen-xQTL Analysis Working Group
 - **Publication**: PMID: 30084846
 - **Genetics publication**: PMID: 40407102
 - **Acknowledgement**: Study data were generated from postmortem brain tissue provided by the Religious Orders Study and Rush Memory and Aging Project (ROSMAP) cohort at Rush Alzheimer's Disease Center, Rush University Medical Center, Chicago.
-- **Omics data**: [syn17015098](https://www.synapse.org/Synapse:syn17015098)
+- **Omics data**: [Glycoproteomics overview (syn78854926)](https://www.synapse.org/Synapse:syn78854926)
 - **Genetics data**: [ng00067](https://dss.niagads.org/datasets/ng00067/)
 - **Disease**: Alzheimer's Disease
 
@@ -44,7 +44,7 @@ Glycoproteomics data profiling N-glycosylation and glycation of proteins from do
 
 ### Molecular Phenotype Matrices
 
-Glycopeptide abundance matrices normalized from TMT-based mass spectrometry data. Available through the AD Knowledge Portal at [syn17015098](https://www.synapse.org/Synapse:syn17015098).
+The [normalized glycopeptide abundance matrix (syn78855123)](https://www.synapse.org/Synapse:syn78855123) used in the glycoQTL analysis includes allele-summed TMEM106B abundances.
 
 ## QTL Analysis
 
